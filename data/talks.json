@@ -4,6 +4,79 @@
       "title": "November, 2026",
       "items": [
         {
+          "date": "12th",
+          "title": "MCP, you barely know her!",
+          "eventName": "DevFest George Town 2026",
+          "social": [
+            {
+              "type": "slides",
+              "link": "https://docs.google.com/presentation/d/1SF1yPV-KY_PQSGSwq4rJeevn5LeFibHzXWPn48ZnZA4/edit?usp=sharing"
+            },
+            {
+              "type": "event",
+              "link": "https://gdg.community.dev/events/details/google-gdg-george-town-presents-devfest-george-town-2026/"
+            }
+          ]
+        },
+        {
+          "date": "5th",
+          "title": "MCP, you barely know her!",
+          "eventName": "DevFest Hong Kong 2026 x HKPC Academy",
+          "social": [
+            {
+              "type": "slides",
+              "link": "https://docs.google.com/presentation/d/1SF1yPV-KY_PQSGSwq4rJeevn5LeFibHzXWPn48ZnZA4/edit?usp=sharing"
+            },
+            {
+              "type": "event",
+              "link": "https://gdg.community.dev/events/details/google-gdg-cloud-hong-kong-presents-devfest-hong-kong-2026-x-hkpc-academy/cohost-gdg-hong-kong/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "November, 2026",
+      "items": [
+        {
+          "date": "28th",
+          "title": "MCP, you barely know her!",
+          "eventName": "DevFest Singapore 2026: Architecting for the Agentic Era",
+          "social": [
+            {
+              "type": "photos",
+              "link": "https://photos.app.goo.gl/Rv4szDnuWQ7h4TSY7"
+            },
+            {
+              "type": "slides",
+              "link": "https://docs.google.com/presentation/d/1SF1yPV-KY_PQSGSwq4rJeevn5LeFibHzXWPn48ZnZA4/edit?usp=sharing"
+            },
+            {
+              "type": "event",
+              "link": "https://gdg.community.dev/events/details/google-gdg-singapore-presents-devfest-singapore-2026-architecting-for-the-agentic-era/cohost-gdg-singapore/"
+            }
+          ]
+        },
+        {
+          "date": "21st",
+          "title": "MCP, you barely know her!",
+          "eventName": "DevFest Cloud Surabaya '26: Building Safe, Secure & Scalable Solutions with AI and Cloud",
+          "social": [
+            {
+              "type": "photos",
+              "link": "https://photos.app.goo.gl/UwzFBMSDbzbdu3NaA"
+            },
+            {
+              "type": "slides",
+              "link": "https://docs.google.com/presentation/d/1SF1yPV-KY_PQSGSwq4rJeevn5LeFibHzXWPn48ZnZA4/edit?usp=sharing"
+            },
+            {
+              "type": "event",
+              "link": "https://gdg.community.dev/events/details/google-gdg-cloud-surabaya-presents-devfest-cloud-surabaya-26-building-safe-secure-amp-scalable-solutions-with-ai-and-cloud/"
+            }
+          ]
+        },
+        {
           "date": "14th",
           "title": "AWS DevOps Agent, more than just another AI tool",
           "eventName": "AWS Community Day AI/ML Edition 2026",
